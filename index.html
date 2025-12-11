@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Virtual Pet</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Start Screen -->
+    <div class="start-screen">
+    <h1>🐾 My Virtual Pet 🐾</h1>
+
+    <label for="username">Your Name:</label>
+    <input type="text" id="player-name" placeholder="Enter your name">
+    
+    <label for="petName">Pet's Name:</label>
+    <input type="text" id="pet-name" placeholder="Enter your pet's name">
+
+    <!-- Pet selection-->
+    <div class="pet-selection">
+      <label>Choose a pet:</label>
+      <div class="buttons">
+        <button type="button" id="cat-button">🐱 Cat</button>
+        <button type="button" id="dog-button">🐶 Dog</button>
+        <button type="button" id="rabbit-button">🐰 Rabbit</button>
+        <button type="button" id="hamster-button">🐹 Hamster</button>
+      </div>
+    </div>
+
+    <!-- Hidden input field -->
+    <input type="hidden" id="selectedPet" name="petType" required>
+
+    <!-- Start button -->
+    <button id="start-button">Start Game</button>
+
+    </div>
+
+    <!-- Game Screen -->
+    <div id="game-screen" class="hidden">
+      <h2>Hello <span id="display-username"></span> and <span id="display-petname"></span>!</h2>
+      <div id="pet-status">
+        <p>Hunger: <span id="hunger-level">50</span></p>
+        <p>Happiness: <span id="happiness-level">50</span></p>
+        <p>Energy: <span id="energy-level">50</span></p>
+      </div>
+
+      <div id="alert-message">
+        
+      </div>
+
+      <div id="pet-actions">
+        <button id="feed-button">Feed 🍎</button>
+        <button id="play-button">Play 🎾</button>
+        <button id="sleep-button">Rest 💤</button>
+      </div>
+    </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

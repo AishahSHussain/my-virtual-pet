@@ -1,0 +1,107 @@
+body {
+    font-family: Tahoma, sans-serif;
+    background-color: aliceblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hidden {
+    display: none;
+}
+
+.start-screen, .game-screen {
+    text-align: center;
+    padding: 30px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 400px;
+    margin-top: 50px;
+
+}
+
+.start-screen h1 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.start-screen label {
+    font-size: 16px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+input[type="text"] {
+    width: 80%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.pet-selection {
+    margin: 20px 0;
+}
+
+.pet-selection .buttons {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+}
+
+.buttons button {
+    padding: 10px 15px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #f0f0f0;
+    transition: background-color 0.3s;
+}
+.buttons button:hover {
+    background-color: #ddd;
+}
+
+#start-button {
+    font-size: 12px;
+    padding: 10px 20px;
+    color: white;
+    background-color: #4CAF50;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+
+#start-button:hover {
+    background-color: #45a049;
+}
+
+button.selected {
+  background-color: #b3e5fc;
+  font-weight: bold;
+}
+
+
+#alert-message {
+    color: white;
+    font-weight: bold;
+    margin: 15px 0;
+    border-radius: 5px;
+    padding: 10px;
+    background-color: red;
+    display: none;
+}
+
+.action-buttons {
+    margin-top: 20px;
+    font-size: 20px;
+    padding: 10px 0;
+    cursor: pointer;
+}
+
